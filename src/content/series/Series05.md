@@ -22,6 +22,6 @@ images:
 ---   
 
 
-Jets set for nowhere
+Jet
 
-There's nothing quite like that airfield, lichen and aluminium set before a line of pine trees. Tranquility broken only for distant rumbles of the outside world. Here is a space that has limited contat with the expected and the normal, and isn't that just a perfect remedy to escape?
+There's nothing quite like that airfield, lichen and aluminium set before a line of pine. Tranquility broken only for distant rumbles of the outside world. Here is a space that has limited contact with the expected and the normal, and isn't that just a great?
