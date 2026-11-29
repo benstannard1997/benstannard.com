@@ -47,14 +47,24 @@ const EAGER_LIMIT = 8;
         images.map((image, i) => (
           <figure class="slide" data-slide hidden={i !== 0}>
             <div class="slide__image">
-              <Photo
-                src={image.src}
-                alt={image.alt}
-                fit="contain"
-                loading={i < EAGER_LIMIT ? 'eager' : 'lazy'}
-                fetchpriority={i === 0 ? 'high' : 'low'}
-                placeholderLabel={`Photograph ${String(i + 1).padStart(2, '0')}`}
-              />
+              {image.src?.endsWith('.mp4') ? (
+<video
+    src={image.src}
+    autoplay
+    muted
+    loop
+    playsinline
+  ></video>
+) : (
+  <Photo
+    src={image.src}
+    alt={image.alt}
+    fit="contain"
+    loading={i < EAGER_LIMIT ? 'eager' : 'lazy'}
+    fetchpriority={i === 0 ? 'high' : 'low'}
+    placeholderLabel={`Photograph ${String(i + 1).padStart(2, '0')}`}
+  />
+)}   
             </div>
             <figcaption class="slide__caption">
               <span class="slide__title">
@@ -172,6 +182,12 @@ const EAGER_LIMIT = 8;
     width: auto;
     max-width: 100%;
   }
+
+.slide__image video {
+  max-height: 100%;
+  width: auto;
+  max-width: 100%;
+}   
 
   .slide__image :global(.placeholder) {
     height: 100%;
