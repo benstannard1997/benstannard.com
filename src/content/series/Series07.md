@@ -15,6 +15,8 @@ images:
     title: "4"
   - src: https://live.staticflickr.com/65535/53550028072_03dc5f7d95_b.jpg
     title: "5"
+  - src: https://live.staticflickr.com/65535/55680809663_38c961a1d1_o.jpg
+    title: "6"
 ---   
 
 
