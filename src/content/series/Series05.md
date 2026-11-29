@@ -24,4 +24,4 @@ images:
 
 Jet
 
-There's nothing quite like that airfield, lichen and aluminium set before a line of pine. Tranquility broken only for distant rumbles of the outside world. Here is a space that has limited contact with the expected and the normal, and isn't that just a great?
+There's nothing quite like that airfield, lichen and aluminium set before a line of pine. Tranquility broken only for distant rumbles of the outside world. Here is a space that has limited contact with the expected and the normal, and isn't that just great?
