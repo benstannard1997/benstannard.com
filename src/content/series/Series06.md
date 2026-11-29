@@ -19,7 +19,7 @@ images:
     title: "6"
   - src: https://live.staticflickr.com/4399/36976064360_1006dca2ab_o.jpg
     title: "7"
---- src: https://live.staticflickr.com/4346/36976067200_765dea199e_o.jpg
+  - src: https://live.staticflickr.com/4346/36976067200_765dea199e_o.jpg
     title: "8"
 
 
