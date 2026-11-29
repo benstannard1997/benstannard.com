@@ -13,7 +13,7 @@ images:
     title: "3"
   - src: https://benstannard.com/Series07.mp4
     title: "4"
- - src: https://live.staticflickr.com/65535/53550028072_03dc5f7d95_b.jpg
+  - src: https://live.staticflickr.com/65535/53550028072_03dc5f7d95_b.jpg
     title: "5"
 ---   
 
