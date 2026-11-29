@@ -4,6 +4,7 @@ export const site = {
   year: '2025',
   nav: [
     { label: 'SERIES', href: '/series' },
+    { label: 'PORTFOLIO', href: '/portfolio' },
     { label: 'ABOUT', href: '/about' },
     { label: 'CONTACT', href: '/contact' },
   ],
