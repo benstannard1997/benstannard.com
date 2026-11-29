@@ -17,7 +17,7 @@ images:
     title: "5"
   - src: https://live.staticflickr.com/65535/55680809663_38c961a1d1_o.jpg
     title: "6"
-  - src: benstannard.com/Series07-2.mp4
+  - src: https://benstannard.com/Series07-2.mp4
     title: "7"
 ---   
 
