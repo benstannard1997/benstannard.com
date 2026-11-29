@@ -19,4 +19,4 @@ images:
     title: "8"
 ---
 
-Your body text here — as much as you need. This is plain markdown, so you can use paragraphs, line breaks, etc.   
+text 
