@@ -6,7 +6,6 @@ import Frame from '../../layouts/Frame.astro';
 // needs rethinking rather than silently growing.
 const series = (await getCollection('series'))
   .sort((a, b) => a.data.order - b.data.order)
-  .slice(0, 4);
 ---
 
 <Frame
