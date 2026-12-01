@@ -2,8 +2,13 @@
 import Frame from '../layouts/Frame.astro';
 import Carousel from '../components/Carousel.astro';
 
-const images = [
-];
+const normalizedImages = images.map((image, i) => ({
+  src: image.src ?? null,
+  alt: image.alt || `${title} — photograph ${i + 1}`,
+  title: image.title || `Photograph ${String(i + 1).padStart(2, '0')}`,
+  description: image.description,
+  href: image.href,
+}));
 ---
 
 <Frame
