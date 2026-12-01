@@ -72,4 +72,18 @@ const home = defineCollection({
   }),
 });
 
-export const collections = { series, home };
+const portfolio = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/portfolio' }),
+  schema: z.object({
+    title: z.string(),
+    images: z.array(z.object({
+      src: z.url().nullable().optional(),
+      alt: z.string().optional(),
+      title: z.string().optional(),
+      description: z.string().optional(),
+      href: z.url().optional(),
+    })),
+  }),
+});   
+
+export const collections = { series, home, portfolio };
