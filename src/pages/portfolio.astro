@@ -33,8 +33,5 @@ const normalizedImages = images.map((image, i) => ({
 
   <Carousel images={normalizedImages} label="Portfolio" />
 
-  <div class="prose">
-    <p>text</p>
-    <p>-</p>
-  </div>
+<div class="prose" set:html={portfolio.body}></div>   
 </Frame>   
